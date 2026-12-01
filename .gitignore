@@ -1,4 +1,8 @@
 node_modules
 .env
-blood-donation-applicati-fd3fb-firebase-adminsdk-fbsvc-6c42dc87bc.json
+.env.*
+!.env.example
 .vercel
+*.pem
+*firebase-adminsdk*.json
+blood-donation-applicati-fd3fb-firebase-adminsdk-fbsvc-6c42dc87bc.json
