@@ -3,6 +3,7 @@ const COLLECTIONS = Object.freeze({
   DONATIONS: 'donationInfo',
   FUNDS: 'foundInfo',
   FEEDBACKS: 'fedBacks',
+  KNOWLEDGE_VECTORS: 'knowledge_vectors',
 });
 
 module.exports = { COLLECTIONS };

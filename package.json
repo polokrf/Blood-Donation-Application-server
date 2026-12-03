@@ -5,7 +5,16 @@
   "scripts": {
     "start": "node src/server.js",
     "dev": "node --watch src/server.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "test:openRouter": "node src/lib/test.llm.js",
+    "test:embedding": "node  src/lib/test.embedding.js",
+    "test:vector": "node  src/lib/test-vector-store.js",
+    "test:mongo": "node  src/lib/test.mongo.js",
+    "test:document": "node src/lib/test-document-loader.js",
+    "test:splitter": "node src/lib/test-text-splitter.js",
+    "test:ingestion": "node src/lib/test-document-ingestion.js",
+    "test:search": "node src/lib/test-vector-search.js",
+    "test:rag": "node src/lib/test-rag-chain.js"
   },
   "keywords": [],
   "author": "",
@@ -15,12 +24,18 @@
     "node": ">=18"
   },
   "dependencies": {
+    "@langchain/core": "^1.5.1",
+    "@langchain/mongodb": "^1.3.1",
+    "@langchain/openrouter": "^0.4.27",
+    "@langchain/textsplitters": "^1.0.2",
     "cors": "^2.8.5",
     "dotenv": "^17.2.3",
     "express": "^5.2.1",
     "firebase-admin": "^13.6.0",
     "groq-sdk": "^1.1.2",
+    "langchain": "^1.6.9",
     "mongodb": "^7.0.0",
+    "pdf-parse": "^1.1.4",
     "stripe": "^20.0.0"
   }
 }

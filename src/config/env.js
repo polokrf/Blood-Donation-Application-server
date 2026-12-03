@@ -18,4 +18,6 @@ module.exports = {
   firebaseServiceKey: process.env.FB_SERVICE_KEY,
   stripeSecretKey: process.env.Payment,
   groqApiKey: process.env.AI_GROQ_API,
+  openRouter_api_key: process.env.OPENROUTER_API_KEY,
+  openRouter_embedding_model:process.env.OPENROUTER_EMBEDDING_MODEL,
 };

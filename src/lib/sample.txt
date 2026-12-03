@@ -1,0 +1,7 @@
+export  const text =`Blood Donation Application
+
+Our application helps people find blood donors.
+
+Users can search for donors based on blood group and location.
+
+Donors can register and respond to blood donation requests.`
